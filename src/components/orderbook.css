@@ -1,0 +1,61 @@
+.orderbook-container {
+  width: 100%;
+  margin-top: 25px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.orderbook-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222222;
+}
+
+.orderbook-sections {
+  display: flex;
+  gap: 20px;
+}
+
+.bids-section,
+.asks-section {
+  flex: 1;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  overflow-x: auto;
+}
+
+.bids-section h3 {
+  color: #16a34a;
+  text-align: center;
+}
+
+.asks-section h3 {
+  color: #dc2626;
+  text-align: center;
+}
+
+.orderbook-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.orderbook-container th,
+.orderbook-container td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #dddddd;
+}
+
+.orderbook-container th {
+  background-color: #e9ecef;
+}
+
+@media (max-width: 600px) {
+  .orderbook-sections {
+    flex-direction: column;
+  }
+}
